@@ -23,14 +23,18 @@ Live2Dは.zip形式で、VRMモデルは.vrm形式でローカルの2DRフォル
 
 ### 2.1 Live2Dモデルのインポート方法
 まず、次を参考にmoc3形式で書き出す。
+
 [moc3ファイルの書き出し | Live2D Manuals & Tutorials](https://docs.live2d.com/cubism-editor-manual/moc3-file/)
+
 書き出されたファイルを、モデルと同名フォルダに入れてzip圧縮する。(hoge.moc3 なら、hogeというフォルダに入れてhogeフォルダをzip圧縮する)
 zipファイルをGoogleドライブなどクラウドストレージに保存する。
 スマホでファイルマネージャーアプリを使って、クラウドストレージからファイルを端末の「2DR」フォルダに保存する。
 
 ※ ファイルマネージャーアプリ
 iOS
+
 [‎「ファイル」をApp Storeで](https://apps.apple.com/jp/app/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/id1232058109)
+
 Android
 [ファイルマネージャー - Google Play のアプリ](https://play.google.com/store/apps/details?id=com.asus.filemanager&hl=ja)
 
