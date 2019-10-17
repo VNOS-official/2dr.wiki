@@ -12,10 +12,9 @@
 
 
 ## 1. クイックスタート
-![](https://gyazo.com/7f92a52a9c2847014974bd76a0a64f54/thumb/1000)
-![](https://gyazo.com/10ab07f856e24d88ea76aa4bcfaf252d/thumb/1000)
-![](https://gyazo.com/634652df31a7c63c2f954195b301b4a1/thumb/1000)
-
+使い方漫画p1  
+使い方漫画p2  
+使い方漫画p3  
 
 ## 2. モデルのインポート方法
 2DRはLive2D・VRMモデルを読み込めます。  
