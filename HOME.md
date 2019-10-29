@@ -96,9 +96,9 @@ A2. 次をご確認ください。
 - ファイル名が半角英数字か
 
 Q3. やっぱり読み込めないんだけど  
-A3. お手数おかけします。調査のためユーザフォーラムかDiscordまでサポート依頼をお願いします。
-[2DR ユーザフォーラム](https://2dr.info/forum/)
-[2DR Discord招待リンク](https://discordapp.com/invite/GwES2K2)
+A3. お手数おかけします。調査のためユーザフォーラムかDiscordまでサポート依頼をお願いします。  
+[2DR ユーザフォーラム](https://2dr.info/forum/)  
+[2DR Discord招待リンク](https://discordapp.com/invite/GwES2K2)  
 
 Q4. トラッキングが外れるんだけど  
 A4. 申し訳ございません。精度向上は今後の課題として取り組んでいきます。
